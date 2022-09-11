@@ -31,4 +31,4 @@ Thats cool! But we can add a bit of stylish on it. What about colors? and a chat
 }
 ```
 And here we go:  
-![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018640699853377546/unknown.png)
+![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018643324313284691/unknown.png)
