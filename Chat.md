@@ -21,7 +21,7 @@ Plugin can do it very simple for you. You will just need put:
 }
 ```
 With this, it will be print to chat:  
-![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018641581315719268/unknown.png)
+![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018644039802814544/unknown.png)
 
 Thats cool! But we can add a bit of stylish on it. What about colors? and a chat tag?      
 ```
@@ -31,4 +31,4 @@ Thats cool! But we can add a bit of stylish on it. What about colors? and a chat
 } 
 ```
 And here we go:  
-![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018643324313284691/unknown.png)
+![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018644114255913020/unknown.png)
