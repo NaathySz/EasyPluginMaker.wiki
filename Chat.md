@@ -23,7 +23,7 @@ Plugin can do it very simple for you. You will just need put:
 With this, it will be print to chat:  
 ![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018644039802814544/unknown.png)
 
-Thats cool! But we can add a bit of stylish on it. What about colors? and a chat tag?      
+Thats cool! But we can add a bit of stylish on it. What about colors? and a chat tag? So we do  
 ```
 "!myinfo"
 {
