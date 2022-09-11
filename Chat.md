@@ -27,8 +27,8 @@ Thats cool! But we can add a bit of stylish on it. What about colors? and a chat
 ```
 "!myinfo"
 {
-   "print"   "{darkred}[TAG] {default}Your name is {green}{PLAYERNAME}{default}, Your playing for {green}{SECTION_TIME}{default}, {default}Your UserID is {green}{USERID}{default}, Your SteamID is {green}{STEAM32}{default}, {default}You have {green}{PING}ms"
-}
+   "print"   "{darkred}[TAG] {default}Your nick is {green}{PLAYERNAME}{default}, you are playing for {green}{SECTION_TIME}{default}, {default}your UserID is {green}{USERID}{default}, your SteamID is {green}{STEAM32}{default}, {default}you have {green}{PING}ms"
+} 
 ```
 And here we go:  
 ![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018643324313284691/unknown.png)
