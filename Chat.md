@@ -31,4 +31,7 @@ Thats cool! But we can add a bit of stylish on it. What about colors? and a chat
 } 
 ```
 And here we go:  
-![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018644114255913020/unknown.png)
+![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018644454028087326/unknown.png)
+
+Much better, right? 
+You can see all colors available to use here: `https://steamuserimages-a.akamaihd.net/ugc/1687145409422722422/6D64FF7D53574FADD931920905E160E66B9A5ACB/?`
