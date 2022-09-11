@@ -1,5 +1,5 @@
 
-Lets start by "Chat" first.
+So we are now in "Chat" Section.
 For this, lets say you want create a command to display a simple chat information, like a Discord link. So you will do:
 
 ```
@@ -9,7 +9,7 @@ For this, lets say you want create a command to display a simple chat informatio
 }
 ```
 
-When player writte `!discord` in chat, the plugin will show this link.
+When player writte `!discord` in chat, the plugin will show this link. Simple, no?
 
 Now, lets say you want display player informations, like section time, steam, etc.
 Plugin can do it very simple for you. You will just need put:
