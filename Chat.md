@@ -37,4 +37,4 @@ Much better, right?
 Thats all for chat. You can try by yourself now, its simple and very useful.  
 
 You can see all colors available by clicking here:  
-https://steamuserimages-a.akamaihd.net/ugc/1687145409422722422/6D64FF7D53574FADD931920905E160E66B9A5ACB/?  
+https://steamuserimages-a.akamaihd.net/ugc/1687145409422722422/6D64FF7D53574FADD931920905E160E66B9A5ACB/
