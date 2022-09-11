@@ -1,0 +1,1 @@
+**[Back](https://github.com/NaathySz/EasyPluginMaker/wiki/Aliases) | [Home](https://github.com/NaathySz/EasyPluginMaker/wiki/Home) | [Next ](https://github.com/NaathySz/EasyPluginMaker/wiki/Menus)**
