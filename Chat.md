@@ -30,5 +30,5 @@ Thats cool! But we can add a bit of stylish on it. What about colors? and a chat
    "print"   "{darkred}[TAG] {default}Your name is {green}{PLAYERNAME}{default}, Your playing for {green}{SECTION_TIME}{default}, {default}Your UserID is {green}{USERID}{default}, Your SteamID is {green}{STEAM32}{default}, {default}You have {green}{PING}ms"
 }
 ```
-And there we go:  
+And here we go:  
 ![!myinfo example](https://cdn.discordapp.com/attachments/930437394975567923/1018640699853377546/unknown.png)
