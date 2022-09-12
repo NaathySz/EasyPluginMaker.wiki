@@ -2,7 +2,7 @@ Maybe the easiest to understand. Have you ever come across to see someone try a 
 ```
 "aliases"
 {
-"sm_ws"     "sm_skin"
+    "sm_ws"     "sm_skin"
 }
 ```   
 This is all you need. At the left, you put the original command. At the right, the command who will calls the original command.  
@@ -11,7 +11,7 @@ Here is an example:
 ```
 "aliases"
 {
-"sm_ws"     "sm_skin;sm_skins;sm_weaponskin"
+    "sm_ws"     "sm_skin;sm_skins;sm_weaponskin"
 }
 ```  
 Simple that way. 
