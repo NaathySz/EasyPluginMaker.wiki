@@ -23,6 +23,7 @@ Well, as you can see in the previous tutorial, we did an submenu with staff list
                         }
 		}
         }
+}
 ```  
 We just put **"disabled"** below our **"value"**. So much better for display only informations.  
 Our final result:  
