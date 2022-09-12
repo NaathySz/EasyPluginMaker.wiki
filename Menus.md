@@ -1,4 +1,4 @@
-This will be a bit large, so im sorry if its confuse. By the way, lets start.  
+This will be a bit large. To not put all here, i will do "sub sections".
 Lets create a menu to navigate between our basic server commands. For it, we should do  
 ```
 "!commands"
