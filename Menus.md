@@ -33,15 +33,15 @@ Lets create a menu to navigate between our basic server commands. For it, we sho
 }
 ```  
 Let me explain step by step:  
-"!commands" is what we need writte in chat to open this menu.  
-"title" is our menu title  
-"closebutton" is if our menu should have a button to close. (0 = no | 1 = yes)  
-"timetoclose" is how many seconds menu close automatically. In our case, we did `0`, what means that never will close, unless the player do it.  
+**"!commands"** - What we need writte in chat to open this menu.  
+**"title"** - Our menu title  
+**"closebutton"** - Our menu should have a button to close. (0 = no | 1 = yes)  
+**"timetoclose"** - How many seconds menu close automatically. In our case, we did `0`, what means that never will close, unless the player do it.  
   
-"items" is saying to the plugin that we start to edit our items now. Dont change this name.  
+"items" - We are saying to the plugin that we start to edit our items now. Dont change this name.  
 
-"Our Discord" is our first item name  
-"value" is if player select this item, then that command will be called.  
+"Our Discord" - Our first item name  
+"value" - If player select this item, then that command will be called.  
 
 Our final result for this:  
 ![Menu example](https://cdn.discordapp.com/attachments/930437394975567923/1018687931566788618/unknown.png)
