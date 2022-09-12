@@ -38,10 +38,10 @@ Let me explain step by step:
 **"closebutton"** - Our menu should have a button to close. (0 = no | 1 = yes)  
 **"timetoclose"** - How many seconds menu close automatically. In our case, we did `0`, what means that never will close, unless the player do it.  
   
-"items" - We are saying to the plugin that we start to edit our items now. Dont change this name.  
+**"items"** - We are saying to the plugin that we start to edit our items now. Dont change this name.  
 
-"Our Discord" - Our first item name  
-"value" - If player select this item, then that command will be called.  
+**"Our Discord"** - Our first item name  
+**"value"** - If player select this item, then that command will be called.  
 
 Our final result for this:  
 ![Menu example](https://cdn.discordapp.com/attachments/930437394975567923/1018687931566788618/unknown.png)
