@@ -14,12 +14,12 @@ Well, as you can see in the previous tutorial, we did an submenu with staff list
 			"Staff name"
 			{
 				"value"    ""
-                                "disabled"    ""
+                                "disabled"    "1"
 			}
                         "Staff name"
                         {
                         	"value"    ""
-                                "disabled"    ""
+                                "disabled"    "1"
                         }
 		}
         }
