@@ -9,4 +9,4 @@
 ---  
 If even after read the wiki you still cant configure or have some doubt/problem, dont hesitate to create a new issue! Also, you can contact me via [Steam](https://steamcommunity.com/id/nathyzinha) or [Discord](https://discord.com/users/476946479110684683).  
   
-Thank you so much for use this plugin! I hope it help you someway.  
+Thank you so much for use this plugin! I hope it help you some way.  
