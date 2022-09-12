@@ -1,8 +1,8 @@
 This will be a bit large, so im sorry if its confuse. By the way, lets start.  
 Lets create a menu to navigate between our basic server commands. For it, we should do  
 ```
-	"!commands"
-	{
+"!commands"
+{
 	"title" 	"Commands menu" 
 	"closebutton" 	"1" 
 	"timetoclose" 	"0" 
