@@ -14,4 +14,5 @@ Here is an example:
     "sm_ws"     "sm_skin;sm_skins;sm_weaponskin"
 }
 ```  
-Simple that way. 
+Simple that way. Also, dont forget the `sm_` at the start of command. Plugin will detect chat prefix automatically.
+So, the result of our example is: When player type `sm_skin` or `!skin` in the chat, `!ws` will be called. Now, try yourself.
