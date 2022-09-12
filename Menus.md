@@ -1,6 +1,4 @@
-This will be a bit large. To not confuse someone, i will do "sub sections".  
-[Sub Menus](https://github.com/NaathySz/EasyPluginMaker/wiki/Sub-Menus)  
-[Disabled Items](https://github.com/NaathySz/EasyPluginMaker/wiki/Disabled-Items)
+This will be a bit large. To not confuse someone, i will separate by 3 parts. ( [Menus](https://github.com/NaathySz/EasyPluginMaker/wiki/Menus) | [Sub Menus](https://github.com/NaathySz/EasyPluginMaker/wiki/Sub-Menus) | [Disabled Items](https://github.com/NaathySz/EasyPluginMaker/wiki/Disabled-Items) )
   
 Lets create a menu to navigate between our basic server commands. For it, we should do  
 ```
